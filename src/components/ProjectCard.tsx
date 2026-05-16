@@ -24,22 +24,22 @@ export function ProjectCard({ project, className }: { project: Project; classNam
           </span>
         </div>
       </div>
-      <div className="p-8">
+      <div className="p-6 md:p-8">
         <div className="flex items-start justify-between mb-4">
-          <h3 className="font-display font-bold text-2xl tracking-tight">{project.title}</h3>
+          <h3 className="font-display font-bold text-xl md:text-2xl tracking-tight pr-4">{project.title}</h3>
           <span className="text-[10px] font-bold uppercase tracking-widest text-zinc-500">{project.platform}</span>
         </div>
-        <p className="text-zinc-400 text-sm mb-8 leading-relaxed line-clamp-2">
+        <p className="text-zinc-400 text-sm mb-6 md:mb-8 leading-relaxed line-clamp-3 md:line-clamp-2">
           {project.description}
         </p>
-        <div className="flex flex-wrap gap-2 mb-10">
+        <div className="flex flex-wrap gap-2 mb-8 md:mb-10">
           {project.tags.map(tag => (
             <span key={tag} className="text-[10px] font-bold uppercase tracking-widest text-zinc-500 border border-white/5 px-2 py-1 rounded-md">
               {tag}
             </span>
           ))}
         </div>
-        <button className="w-full py-4 rounded-xl bg-white text-black text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2 transition-all hover:bg-zinc-200">
+        <button className="w-full py-3.5 md:py-4 rounded-xl bg-white text-black text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2 transition-all hover:bg-zinc-200">
           View Prototype <ArrowRight size={14} />
         </button>
       </div>

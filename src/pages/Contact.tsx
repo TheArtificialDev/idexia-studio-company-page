@@ -40,15 +40,15 @@ export default function Contact() {
   };
 
   return (
-    <div className="pt-32 pb-24 px-6 max-w-7xl mx-auto">
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+    <div className="pt-32 pb-24 px-4 md:px-6 max-w-7xl mx-auto">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-16">
         <motion.div
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
         >
           <div className="label-caps mb-8 text-zinc-500">Contact</div>
-          <h1 className="font-display text-5xl md:text-8xl font-bold tracking-tighter mb-12 uppercase">Inquiry.</h1>
-          <p className="text-lg text-zinc-400 mb-12 max-w-md leading-relaxed">
+          <h1 className="font-display text-4xl md:text-8xl font-bold tracking-tighter mb-10 md:mb-12 uppercase">Inquiry.</h1>
+          <p className="text-base md:text-lg text-zinc-400 mb-10 md:mb-12 max-w-md leading-relaxed">
             Whether you want to collaborate on a new project or just have a question about my apps, I'd love to hear from you.
           </p>
 
@@ -78,7 +78,7 @@ export default function Contact() {
         <motion.div
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
-          className="glass rounded-[40px] p-8 md:p-16"
+          className="glass rounded-[32px] md:rounded-[40px] p-6 md:p-16"
         >
           <form onSubmit={handleSubmit} className="space-y-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

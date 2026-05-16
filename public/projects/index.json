@@ -1,0 +1,30 @@
+[
+  {
+    "id": "100-amazing-scripts",
+    "displayName": "100 Amazing Scripts for Developers",
+    "path": "/projects/100-amazing-scripts-for-developer/100-Amazing-scripts-for-developers",
+    "readme": null
+  },
+  {
+    "id": "kubernets-scripts",
+    "displayName": "Kubernets Scripts",
+    "path": "/projects/kubernets-scripts/kubernets_scripts",
+    "readme": "/projects/kubernets-scripts/kubernets_scripts/README.md",
+    "docs": [
+      "/projects/kubernets-scripts/kubernets_scripts/docs/USAGE_GUIDE.md",
+      "/projects/kubernets-scripts/kubernets_scripts/docs/WORKFLOWS.md"
+    ]
+  },
+  {
+    "id": "linux-admin-scripts",
+    "displayName": "Linux Admin Scripts",
+    "path": "/projects/linux-admin-scripts/linux_admin_scripts",
+    "readme": "/projects/linux-admin-scripts/linux_admin_scripts/README.md"
+  },
+  {
+    "id": "machine-learning-models",
+    "displayName": "Machine Learning Models",
+    "path": "/projects/machine-learning-models",
+    "readme": null
+  }
+]

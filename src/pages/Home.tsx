@@ -9,26 +9,26 @@ export default function Home() {
   return (
     <div className="overflow-x-hidden">
       {/* Hero Section */}
-      <section className="relative pt-40 pb-20 md:pt-64 md:pb-40 px-6">
+      <section className="relative pt-36 pb-20 md:pt-64 md:pb-40 px-6">
         <div className="max-w-7xl mx-auto relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            <div className="label-caps mb-8 text-zinc-500">Solo App Studio</div>
-            <h1 className="text-[clamp(60px,12vw,160px)] leading-[0.82] font-light tracking-tighter text-zinc-100 mb-12">
+            <div className="label-caps mb-6 md:mb-8 text-zinc-500">Solo App Studio</div>
+            <h1 className="text-[clamp(52px,12vw,160px)] leading-[0.82] font-light tracking-tighter text-zinc-100 mb-10 md:mb-12">
               CRAFTING<br/><span className="text-zinc-500">UTILITY.</span>
             </h1>
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-12">
-              <p className="text-lg md:text-xl text-zinc-400 max-w-md leading-relaxed italic border-l border-zinc-800 pl-6">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 md:gap-12">
+              <p className="text-base md:text-xl text-zinc-400 max-w-md leading-relaxed italic border-l border-zinc-800 pl-6">
                 A launchpad for experimental mobile applications and specialized digital tools across various formats.
               </p>
-              <div className="flex flex-wrap gap-6">
-                <button className="px-10 py-5 rounded-xl bg-white text-black font-bold text-xs uppercase tracking-widest hover:bg-zinc-200 transition-colors">
+              <div className="flex flex-col sm:flex-row flex-wrap gap-4 md:gap-6">
+                <button className="px-8 md:px-10 py-4 md:py-5 rounded-xl bg-white text-black font-bold text-xs uppercase tracking-widest hover:bg-zinc-200 transition-colors">
                   Explore Showcase
                 </button>
-                <button className="px-10 py-5 rounded-xl glass font-bold text-xs uppercase tracking-widest hover:bg-white/10 transition-colors">
+                <button className="px-8 md:px-10 py-4 md:py-5 rounded-xl glass font-bold text-xs uppercase tracking-widest hover:bg-white/10 transition-colors">
                   Studio Updates
                 </button>
               </div>
@@ -37,9 +37,11 @@ export default function Home() {
         </div>
 
         {/* Decorative elements */}
-        <div className="absolute top-0 right-0 w-full h-full opacity-[0.03] pointer-events-none">
-           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150%] h-[150%] border-[1px] border-white rounded-full"></div>
-        </div>
+          <div className="absolute inset-0 pointer-events-none overflow-hidden">
+            <div className="absolute top-0 right-0 w-full h-full opacity-[0.03]">
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150%] h-[150%] border-[1px] border-white rounded-full"></div>
+            </div>
+          </div>
       </section>
 
       {/* Featured Projects Grid */}

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Rocket, Github, Twitter, Linkedin, Mail } from 'lucide-react';
+import { Github, Twitter, Linkedin } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -7,8 +7,8 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-16">
         <div className="col-span-1 md:col-span-2">
           <Link to="/" className="flex items-center gap-3 mb-8">
-            <div className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-black">
-              <Rocket size={18} />
+            <div className="w-8 h-8 rounded-lg bg-white flex items-center justify-center overflow-hidden">
+              <img src="/logo.svg" alt="Idexia Studio" className="w-full h-full object-contain p-1" />
             </div>
             <span className="font-display font-bold text-xl tracking-tighter uppercase font-light tracking-tighter">IDEXIA STUDIO</span>
           </Link>

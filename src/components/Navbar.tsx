@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'motion/react';
-import { Menu, X, Rocket } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 
 export default function Navbar() {
@@ -16,12 +16,12 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 px-6 py-4">
+    <nav className="fixed top-0 left-0 right-0 z-50 px-6 py-4 md:bottom-auto md:top-0">
       <div className="max-w-7xl mx-auto">
-        <div className="glass rounded-2xl md:rounded-full px-8 py-4 flex items-center justify-between">
-          <Link to="/" className="flex items-center gap-3 group">
-            <div className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-black transition-transform group-hover:rotate-12">
-              <Rocket size={18} />
+        <div className="glass rounded-2xl md:rounded-full px-4 py-3 md:px-8 md:py-4 flex items-center justify-between md:justify-between">
+          <Link to="/" className="hidden md:flex items-center gap-3 group">
+            <div className="w-8 h-8 rounded-lg bg-white flex items-center justify-center overflow-hidden transition-transform group-hover:rotate-12">
+              <img src="/logo.svg" alt="Idexia Studio" className="w-full h-full object-contain p-1" />
             </div>
             <span className="font-display font-bold text-xl tracking-tighter">IDEXIA</span>
           </Link>
@@ -43,9 +43,10 @@ export default function Navbar() {
           </div>
 
           {/* Mobile Toggle */}
-          <button 
-            className="md:hidden p-1 text-zinc-400 hover:text-white transition-colors"
+          <button
+            className="md:hidden p-2 text-zinc-400 hover:text-white transition-colors ml-auto"
             onClick={() => setIsOpen(!isOpen)}
+            aria-label={isOpen ? 'Close navigation' : 'Open navigation'}
           >
             {isOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
@@ -56,7 +57,7 @@ export default function Navbar() {
           <motion.div 
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="md:hidden mt-4 glass rounded-2xl p-6 flex flex-col gap-4"
+            className="md:hidden fixed bottom-4 left-4 right-4 glass rounded-[28px] p-3 flex items-center justify-between gap-2"
           >
             {navLinks.map((link) => (
               <Link
@@ -64,8 +65,8 @@ export default function Navbar() {
                 to={link.path}
                 onClick={() => setIsOpen(false)}
                 className={cn(
-                  "text-base font-medium transition-colors",
-                  location.pathname === link.path ? "text-neutral-900" : "text-neutral-500"
+                  "flex-1 text-center text-[10px] font-bold uppercase tracking-[0.18em] py-3 rounded-2xl transition-colors",
+                  location.pathname === link.path ? "bg-white text-black" : "text-zinc-400 hover:text-white hover:bg-white/5"
                 )}
               >
                 {link.name}
